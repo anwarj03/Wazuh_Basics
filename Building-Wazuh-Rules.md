@@ -1,4 +1,4 @@
-![building wazuh rules screenshot 1](building-wazuh-rules-01.png)
+![building wazuh rules screenshot 1](images/building-wazuh-rules-01.png)
 # Introduction
 
 In the previous topic, [Exploring Wazuh](https://tryhackme.com/room/exploringwazuh), you learned about basic Wazuh concepts: decoders and rules. Out of the box, Wazuh has a comprehensive set of pre-configured rules, but there are still scenarios or risks unique to an organization that these rules may not cover. To compensate for this, organizations can create custom alert rules, which is the focus of this material.
@@ -88,7 +88,7 @@ Decoder Results
 
 In Wazuh, you can test decoders interactively. Open **Server Management** > **Ruleset Test**.  
 Once in there, paste the raw web logs from the beginning of this task and click **Test**
-![building wazuh rules screenshot 2](building-wazuh-rules-02.png)
+![building wazuh rules screenshot 2](images/building-wazuh-rules-02.png)
 
 You will see that no decoder matched. Let's create a new one in **Server Management** > **Decoders**.  
 Once in there, search for **local_decoder.xml** and open it. This is the file for your custom decoders.
