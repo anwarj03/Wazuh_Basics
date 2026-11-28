@@ -1,4 +1,4 @@
-![exploring wazuh screenshot 1](exploring-wazuh-01.png)
+![exploring wazuh screenshot 1](images/exploring-wazuh-01.png)
 
 # Introduction
 
@@ -44,11 +44,11 @@ In more technical terms, the Wazuh server is a complex deployment consisting of 
 Deploy the Wazuh management server: 
 set your credentials : - Username: `**********`   - Password: `***************`
 
-![exploring wazuh screenshot 2](exploring-wazuh-02.png)
+![exploring wazuh screenshot 2](images/exploring-wazuh-02.png)
 
 Click Log in. Once you log in, you should see the Overview page:
 
-![exploring wazuh screenshot 3](exploring-wazuh-03.png)
+![exploring wazuh screenshot 3](images/exploring-wazuh-03.png)
 
 # Installing Wazuh Agents
 
@@ -56,19 +56,19 @@ Click Log in. Once you log in, you should see the Overview page:
 
 Agents monitor the events that take place on the device, such as authentication and OS activities; they also audit the device for misconfigurations and much more.
 
-![exploring wazuh screenshot 4](exploring-wazuh-04.png)
+![exploring wazuh screenshot 4](images/exploring-wazuh-04.png)
 
 You should now see the main Agents menu. Feel free to explore the page, or see the instructions for deploying new agents. 
 Wazuh agents support Windows, Linux, and MacOS, and are fairly easy to install by following the documentation.
 
-![exploring wazuh screenshot 5](exploring-wazuh-05.png)
+![exploring wazuh screenshot 5](images/exploring-wazuh-05.png)
 
 ## Agent Groups
 
 If you would deploy an agent, you'd need to specify the IP address of your Wazuh server, the agent name (typically the same as the hostname), and the group. The agents can be organized into groups, each of which can contain specific audit policies and logging settings. For example, a group named **CORP** for corporate servers and desktops, and **BYOD** for personal laptops.
 
-![exploring wazuh screenshot 6](exploring-wazuh-06.png)
-![exploring wazuh screenshot 7](exploring-wazuh-07.png)
+![exploring wazuh screenshot 6](images/exploring-wazuh-06.png)
+![exploring wazuh screenshot 7](images/exploring-wazuh-07.png)
 
 # Configuration Assessment
 
@@ -81,17 +81,17 @@ Select the **YOUR-MACHIEN** agent, click **More**, and open the **IT Hygiene**
 - **Network**: Listening ports (e.g., [^7]RDP), vital for the Exposure Management
 - **Identity**: Local users present on the device, including their privileges
 
-![exploring wazuh screenshot 8](exploring-wazuh-08.png)
-![exploring wazuh screenshot 9](exploring-wazuh-09.png)
-![exploring wazuh screenshot 10](exploring-wazuh-10.png)
+![exploring wazuh screenshot 8](images/exploring-wazuh-08.png)
+![exploring wazuh screenshot 9](images/exploring-wazuh-09.png)
+![exploring wazuh screenshot 10](images/exploring-wazuh-10.png)
 
 [^7]: Remote Desktop Protocol. Microsoft's built-in protocol for delivering a full graphical Windows session to a remote client over TCP 3389. Implemented by mstsc.exe (client) and TermService running under svchost.exe (server). Available on every modern Windows host and the dominant lateral movement method in real ransomware intrusions.
 
 ## Wazuh and CIS Benchmarks
 
 Wazuh is capable of auditing and monitoring an agent's configuration with [^8]CIS benchmarks or even custom checklists. Take a look at the image below. When the Wazuh agent is installed on the Windows machine, it runs 347 CIS security checks (typically PowerShell commands) and verifies the results. You can use it to audit your devices for misconfigurations and prepare them for audit.
-![exploring wazuh screenshot 11](exploring-wazuh-11.png)
-![exploring wazuh screenshot 12](exploring-wazuh-12.png)
+![exploring wazuh screenshot 11](images/exploring-wazuh-11.png)
+![exploring wazuh screenshot 12](images/exploring-wazuh-12.png)
 
 [^8]: CIS (Centre for Internet Security) is a non-profit organisation that helps collect and define standards that can be implemented as preventative measures against cyber attacks
 
@@ -101,13 +101,13 @@ Wazuh is capable of auditing and monitoring an agent's configuration with [^8]CI
 
 Wazuh's **Vulnerability Detection** module is another powerful tool that can be used to periodically scan an agent for vulnerable applications. However, out of the box, it is arguably sensitive. Take, for example, the fresh Ubuntu server named **[^9]linux-server**. During the latest scan, Wazuh reported 1293 vulnerabilities, 3 of which are critical (you might see even more in your lab). While the information is technically correct, just a few of the reported vulnerabilities can be exploited, and IT administrators would need to decide what to patch on their own.
 
-![exploring wazuh screenshot 13](exploring-wazuh-13.png)
-![exploring wazuh screenshot 14](exploring-wazuh-14.png)
+![exploring wazuh screenshot 13](images/exploring-wazuh-13.png)
+![exploring wazuh screenshot 14](images/exploring-wazuh-14.png)
 
 Wazuh reevaluates vulnerabilities from time to time and every time a new package is installed. You can sort and filter vulnerabilities based on various factors such as timestamp, CVE number, package, or description. For example, to filter for Linux kernel vulnerabilities, you should select the **linux-server** agent, go to the **Inventory** subtab, and filter for `package.name`:
 
-![exploring wazuh screenshot 15](exploring-wazuh-15.png)
-![exploring wazuh screenshot 16](exploring-wazuh-16.png)
+![exploring wazuh screenshot 15](images/exploring-wazuh-15.png)
+![exploring wazuh screenshot 16](images/exploring-wazuh-16.png)
 
 For example the latest Notepad++ vulnerability found on the Windows agent is : ==🟡CVE-2026-25926==
 
@@ -116,7 +116,7 @@ For example the latest Notepad++ vulnerability found on the Windows agent is : =
 # Logging and Reporting
 
 The core Wazuh capability is to collect and parse security logs from the agents. With some tweaks, Wazuh becomes a powerful [^10]SIEM, similar to [^11]Elasticsearch and [^12]Kibana. Let's start by checking the authentication logs from the **linux-server**. First, open the **top-left menu** > **Explore** dropdown > **Discover** page. This is the panel where all raw logs can be viewed, including the configuration assessment and vulnerability detection results:
-![exploring wazuh screenshot 17](exploring-wazuh-17.png)
+![exploring wazuh screenshot 17](images/exploring-wazuh-17.png)
 
 Next, let's explore the Discover menu:
 1. Index pattern selector and field search. Useful to learn which fields are present in the events.
@@ -125,7 +125,7 @@ Next, let's explore the Discover menu:
     Time range**: `Last 5 years`
 3. The actual events. You can expand each event by clicking the toggle near the timestamp.
 
-![exploring wazuh screenshot 18](exploring-wazuh-18.png)
+![exploring wazuh screenshot 18](images/exploring-wazuh-18.png)
 
 ## Logs vs Rules vs Alerts
 
@@ -134,22 +134,22 @@ In Wazuh, there is no concept of traditional SIEM logs. Instead, you define what
 ## Dashboards and Reports
 
 While Wazuh has tons of prebuilt dashboards for routine tasks, you might want to create a custom one at some point. To begin with, you can open the **top-left menu** > **Explore** > **Visualize** > **Create Visualization**. For a quick demo, select **Pie**, choose the **wazuh-alerts-*** source, add the **Split slices** bucket, and aggregate by **agent.name**, as shown in the image below. Then, click **Update**. Don't forget to set the global time range to `Last 5 years`.
-![exploring wazuh screenshot 19](exploring-wazuh-19.png)
-![exploring wazuh screenshot 20](exploring-wazuh-20.png)
-![exploring wazuh screenshot 21](exploring-wazuh-21.png)
-![exploring wazuh screenshot 22](exploring-wazuh-22.png)
+![exploring wazuh screenshot 19](images/exploring-wazuh-19.png)
+![exploring wazuh screenshot 20](images/exploring-wazuh-20.png)
+![exploring wazuh screenshot 21](images/exploring-wazuh-21.png)
+![exploring wazuh screenshot 22](images/exploring-wazuh-22.png)
 
 _Building custom visualizations_
 
 You can combine multiple visualization panels into a single dashboard. You can explore the prepared **Demo Dashboard** by navigating to the **top-left menu** > **Explore** > **Dashboards** menu. The menu might be overwhelming at first, but overall, Wazuh has very powerful reporting capabilities.
-![exploring wazuh screenshot 23](exploring-wazuh-23.png)
+![exploring wazuh screenshot 23](images/exploring-wazuh-23.png)
 
 # Custom Log Collection
 
 ## Agent Configuration
 
 Wazuh collects basic system logs by default, but that's usually not enough for mature [^13]SOC teams. To collect custom logs, you need to specify the requirements in the **Groups** menu, and they will automatically propagate to all active agents. I have already added two custom settings to the **default** group to collect **/var/log/auth.log** from Linux and MS Defender event logs from Windows agents. You can check it out by going to **Agents management** > **Groups** and clicking the pencil icon:
-![exploring wazuh screenshot 24](exploring-wazuh-24.png)
+![exploring wazuh screenshot 24](images/exploring-wazuh-24.png)
 
 You can add this section to monitor Sysmon events
 
