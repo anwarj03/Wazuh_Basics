@@ -18,5 +18,5 @@ The material is for learning and lab practice. Try rules in a test environment b
 ## Sources
 
 - [TryHackMe: Exploring Wazuh](https://tryhackme.com/room/exploringwazuh)
-- [TryHackMe: Wazuh Rules](https://tryhackme.com/room/wazuhrules)
+- [TryHackMe: Building Wazuh Rules](https://tryhackme.com/room/buildingwazuhrules)
 - [Wazuh documentation](https://documentation.wazuh.com/current/)
