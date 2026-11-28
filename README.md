@@ -1,3 +1,5 @@
+![Wazuh logo](images/wazuh-logo.png)
+
 # Wazuh Basics
 
 A practical starting point for learning Wazuh, an open-source security platform for endpoint monitoring, vulnerability detection, configuration assessment, log analysis, and alerting.
