@@ -4,7 +4,6 @@
 
 Wazuh has come a long way since its early days as a basic intrusion detection system. Over the years, it has grown into a unified security platform that SOC analysts, sysadmins, and GRC teams can effectively use.
 
-> [!Note ] Wazuh
 > Wazuh is a free and open-source security platform that provides threat detection, integrity monitoring, incident response, and compliance capabilities. Wazuh can collect data from various sources, including logs, events, network traffic, and cloud metadata. It can automate response actions, such as blocking malicious traffic or isolating infected hosts.
 
 ## What Is Wazuh
