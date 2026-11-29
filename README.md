@@ -4,7 +4,7 @@
 
 A practical starting point for learning Wazuh, an open-source security platform for endpoint monitoring, vulnerability detection, configuration assessment, log analysis, and alerting.
 
-This repository collects two walkthroughs with their screenshots. Read them in order:
+This repository collects two walkthroughs. Read them in order:
 
 1. [Exploring Wazuh](Exploring-Wazuh.md) introduces the Wazuh manager and agents, dashboard, IT hygiene, CIS configuration checks, vulnerability detection, log discovery, dashboards, decoders, and rules.
 2. [Building Wazuh Rules](Building-Wazuh-Rules.md) walks through log decoding, rule structure and severity, testing rules, CDB lookups, frequency-based detections, exclusions, and tuning.
