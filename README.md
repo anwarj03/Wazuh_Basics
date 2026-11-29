@@ -13,7 +13,6 @@ This repository collects two walkthroughs with their screenshots. Read them in o
 
 - Start with **Exploring Wazuh** to learn the platform and its main components.
 - Continue with **Building Wazuh Rules** to write and test detections against parsed events.
-- Use the included screenshots alongside each step. The TryHackMe-hosted illustrations in the notes remain linked to their original image URLs.
 
 The material is for learning and lab practice. Try rules in a test environment before using them on production systems.
 
