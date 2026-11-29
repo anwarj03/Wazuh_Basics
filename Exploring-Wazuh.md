@@ -108,7 +108,7 @@ Wazuh reevaluates vulnerabilities from time to time and every time a new package
 ![exploring wazuh screenshot 15](images/exploring-wazuh-15.png)
 ![exploring wazuh screenshot 16](images/exploring-wazuh-16.png)
 
-For example the latest Notepad++ vulnerability found on the Windows agent is : ==🟡CVE-2026-25926==
+For example the latest Notepad++ vulnerability found on the Windows agent is : ***CVE-2026-25926***
 
 [^9]: Linux is a command line operating system based on unix. There are multiple operating systems that are based on Linux.
 
